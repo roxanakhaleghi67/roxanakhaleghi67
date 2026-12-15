@@ -53,6 +53,11 @@ Django · SQLAlchemy · Docker · Git · GitHub Actions
 - **Documented** — setup, usage, sample data and known limitations in every README, with explicit
   *in-progress* labels where work is not finished.
 
+## 📄 More
+
+- [**Research portfolio**](PORTFOLIO.md) — the honest state of each project (goal, method, result, limitations).
+- [**Research statement**](RESEARCH.md) — my doctoral research direction.
+
 ## 📫 Contact
 
 - **Email:** roxana.khaleghi@uok.ac.ir
