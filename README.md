@@ -40,6 +40,16 @@ optimization in the loop**, for **digital twins** of urban mobility and fleet al
 | [**AI Assistant API**](https://github.com/roxanakhaleghi67/My-AI) | FastAPI chat service with per-session memory, an LLM behind LangChain and SQLite logging; `/health` answers without a key. | FastAPI · LangChain · SQLAlchemy |
 | [**Project Performance Dashboard**](https://github.com/roxanakhaleghi67/project-and-task-management-dashboard) | Earned-value metrics (PV/EV/AC, CPI/SPI/SV/CV/EAC) from CSV/Excel, interactive charts and Excel/PDF reports; pure calculation logic covered by 17 tests. | Streamlit · pandas · Plotly |
 
+## 💼 Product &amp; freelance work
+
+A complete, production-ready **online store**, designed and delivered end to end:
+
+[<img alt="Mobile Shop storefront" src="https://raw.githubusercontent.com/roxanakhaleghi67/mobile-shop-wordpress/main/screenshots/01-home.png" width="680">](https://roxanakhaleghi67.github.io/mobile-shop-wordpress/)
+
+| Project | What it demonstrates | Stack |
+| --- | --- | --- |
+| [**Mobile Shop — WooCommerce storefront**](https://github.com/roxanakhaleghi67/mobile-shop-wordpress) · [**live demo**](https://roxanakhaleghi67.github.io/mobile-shop-wordpress/) | A full Persian (RTL) store: custom Astra child theme, a custom core plugin (Zarinpal &amp; Zibal gateways, customer wallet, delivery receipt, SMS, SEO, contact form), demo data and a one-command Ubuntu 24 installer. | WordPress · WooCommerce · PHP 8.3 · Nginx |
+
 ## 🧰 Methods & tools
 
 Python · PyTorch · TensorFlow · scikit-learn · XGBoost · NumPy · pandas · Streamlit · FastAPI ·
