@@ -40,6 +40,16 @@
 | [**API دستیار هوش مصنوعی**](https://github.com/roxanakhaleghi67/My-AI) | سرویس چت FastAPI با حافظهٔ هر نشست، مدل زبانی از طریق LangChain و ثبت در SQLite؛ مسیر `/health` بدون کلید پاسخ می‌دهد. | FastAPI · LangChain · SQLAlchemy |
 | [**داشبورد عملکرد پروژه**](https://github.com/roxanakhaleghi67/project-and-task-management-dashboard) | شاخص‌های ارزش کسب‌شده (PV/EV/AC، CPI/SPI/SV/CV/EAC) از CSV/Excel، نمودار تعاملی و خروجی Excel/PDF؛ منطق خالص با ۱۷ تست پوشش داده شده. | Streamlit · pandas · Plotly |
 
+## 💼 کار محصولی و فریلنسری
+
+یک **فروشگاه اینترنتی کامل** که از صفر تا صد طراحی و تحویل داده شده است:
+
+[<img alt="فروشگاه موبایل‌شاپ" src="https://raw.githubusercontent.com/roxanakhaleghi67/mobile-shop-wordpress/main/screenshots/01-home.png" width="680">](https://roxanakhaleghi67.github.io/mobile-shop-wordpress/)
+
+| پروژه | چه چیزی را نشان می‌دهد | فناوری |
+| --- | --- | --- |
+| [**فروشگاه موبایل‌شاپ — ووکامرس**](https://github.com/roxanakhaleghi67/mobile-shop-wordpress) · [**دموی زنده**](https://roxanakhaleghi67.github.io/mobile-shop-wordpress/) | فروشگاه کامل فارسی (راست‌به‌چپ): قالب فرزند اختصاصی Astra، افزونهٔ هستهٔ اختصاصی (درگاه زرین‌پال و زیبال، کیف پول مشتری، رسید تحویل، پیامک، سئو، فرم تماس)، دادهٔ نمونه و نصب یک‌خطی روی Ubuntu 24. | WordPress · WooCommerce · PHP 8.3 · Nginx |
+
 ## 🧰 روش‌ها و ابزارها
 
 Python · PyTorch · TensorFlow · scikit-learn · XGBoost · NumPy · pandas · Streamlit · FastAPI ·
